@@ -164,7 +164,7 @@ h1, h2, h3, h4 {
 
 .floating-card{
     position: absolute;
-    width: 320px;
+    width: 300px;
     background-color: white;
     padding: 14px;
     border-radius: 36px;
@@ -182,13 +182,13 @@ h1, h2, h3, h4 {
 }
 
 .card-left{
-    left: 40px;
-    top: 50%
+    left: 10px;
+    top: 83%
 }
 
 .card-right{
-    right: 40px;
-    bottom: 15%;
+    right: 10px;
+    bottom: 65%;
 }
 
 /* Tech Stack Section */
