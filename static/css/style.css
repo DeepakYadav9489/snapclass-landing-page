@@ -188,7 +188,7 @@ h1, h2, h3, h4 {
 
 .card-right{
     right: 10px;
-    bottom: 65%;
+    top: 65%;
 }
 
 /* Tech Stack Section */
